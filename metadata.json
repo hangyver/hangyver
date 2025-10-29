@@ -1,0 +1,5 @@
+{
+  "name": "Nano-Banana Image Studio",
+  "description": "An advanced image editing and generation application powered by the Gemini API. Explore various creative cases, upload your images, and use tailored prompts to transform your visuals. Features a side-by-side view of your edits and results.",
+  "requestFramePermissions": []
+}
